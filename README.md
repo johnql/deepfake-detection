@@ -8,3 +8,4 @@ Index Terms — EfficientNet, Anomaly Detection, Algorithms Optimization, Featur
 
 
 Deepfake_Detection_Research_Paper.pdf  .................... Computer Vision Domain Research Paper 
+https://www.overleaf.com/project/670efdc49fe439f8e701e0a7
